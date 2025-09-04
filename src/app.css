@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 243 238;    /* earth.bg */
+  --surface: 239 233 225;/* earth.surface */
+  --ink: 31 41 55;      /* earth.ink */
+  --muted: 107 114 128; /* earth.muted */
+  --accent: 53 94 59;   /* earth.pine */
+  --accent-2: 164 113 73; /* earth.clay */
+  --ring: 79 124 91;    /* earth.moss */
+}
+
+html, body, #svelte {
+  height: 100%;
+}
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--ink));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.link {
+  @apply underline underline-offset-4 decoration-[length:2px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 rounded;
+  --tw-ring-color: rgb(var(--ring));
+}
+
+.card {
+  @apply rounded-2xl border border-[color:rgb(214,201,184)] bg-[rgb(var(--surface))] shadow-soft;
+}
